@@ -15,5 +15,5 @@
 ### Результат:
 1. [Профиль на GutHub: aromarich21](https://github.com/aromarich21)
 2. [Репозиторий](https://github.com/aromarich21/aromarich21.github.io)
-3.[Wiki-page](https://github.com/aromarich21/aromarich21.github.io/wiki/Lab-1)
+3. [Wiki-page](https://github.com/aromarich21/aromarich21.github.io/wiki/Lab-1)
 
